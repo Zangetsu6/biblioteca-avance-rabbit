@@ -1,0 +1,267 @@
+2026-02-19 19:55:04,942 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-02-19 19:55:59,088 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-02-19 19:56:23,660 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:Config-server:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\Config-server\pom.xml.
+2026-02-19 19:56:24,621 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:Libros:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\Libros\pom.xml.
+2026-02-19 19:56:25,157 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:25,201 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier  to /usuario-service/target/classes
+2026-02-19 19:56:25,256 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:api-gateway:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\api-gateway\pom.xml.
+2026-02-19 19:56:25,521 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\biblioteca-Entity\pom.xml.
+2026-02-19 19:56:25,580 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:eureka-server:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\eureka-server\pom.xml.
+2026-02-19 19:56:25,825 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:prestamos-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\prestamos-service\pom.xml.
+2026-02-19 19:56:25,983 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:25,984 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/Libros: com.example:Libros:0.0.1-SNAPSHOT with classifier  to /Libros/target/classes
+2026-02-19 19:56:26,015 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier  to /usuario-service/target/classes
+2026-02-19 19:56:26,067 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:usuario-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\trabajadores-service\pom.xml.
+2026-02-19 19:56:26,162 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:26,197 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:usuario-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\usuario-service\pom.xml.
+2026-02-19 19:56:26,327 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:26,371 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:Libros:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\Libros\pom.xml.
+2026-02-19 19:56:26,428 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:26,473 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier  to /usuario-service/target/classes
+2026-02-19 19:56:26,511 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:prestamos-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\prestamos-service\pom.xml.
+2026-02-19 19:56:26,591 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:26,592 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/Libros: com.example:Libros:0.0.1-SNAPSHOT with classifier  to /Libros/target/classes
+2026-02-19 19:56:26,616 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier  to /usuario-service/target/classes
+2026-02-19 19:56:27,887 [Java indexing] INFO  o.b.c.a.StaticComponentContainer - (StaticComponentContainer.java:368) - Instantiated org.burningwave.core.SLF4JManagedLoggerRepository
+2026-02-19 19:56:27,890 [Java indexing] INFO  o.b.c.a.StaticComponentContainer - (StaticComponentContainer.java:369) - 
+
+	Configuration values for static components:
+
+		background-executor.all-tasks-monitoring.enabled=\
+			true
+		background-executor.all-tasks-monitoring.interval=\
+			30000
+		background-executor.all-tasks-monitoring.logger.enabled=\
+			false
+		background-executor.all-tasks-monitoring.minimum-elapsed-time-to-consider-a-task-as-probable-dead-locked=\
+			300000
+		background-executor.all-tasks-monitoring.probable-dead-locked-tasks-handling.policy=\
+			log only
+		background-executor.queued-task-executor[0].name=\
+			Low priority tasks
+		background-executor.queued-task-executor[0].priority=\
+			1
+		background-executor.queued-task-executor[1].name=\
+			Normal priority tasks
+		background-executor.queued-task-executor[1].priority=\
+			5
+		background-executor.queued-task-executor[2].name=\
+			High priority tasks
+		background-executor.queued-task-executor[2].priority=\
+			10
+		background-executor.task-creation-tracking.enabled=\
+			${background-executor.all-tasks-monitoring.enabled}
+		banner.additonal-informations=\
+			${Implementation-Title} ${Implementation-Version}
+		banner.additonal-informations.retrieve-from-manifest-file-with-implementation-title=\
+			Burningwave Core
+		banner.file=\
+			org/burningwave/banner.bwb
+		banner.hide=\
+			true
+		buffer-handler.default-allocation-mode=\
+			ByteBuffer::allocateDirect
+		buffer-handler.default-buffer-size=\
+			1024
+		group-name-for-named-elements=\
+			Burningwave
+		iterable-object-helper.default-values-separator=\
+			;
+		iterable-object-helper.parallel-iteration.applicability.default-minimum-collection-size=\
+			2
+		iterable-object-helper.parallel-iteration.applicability.max-runtime-thread-count-threshold=\
+			autodetect
+		iterable-object-helper.parallel-iteration.applicability.output-collection-enabled-types=\
+			java.util.concurrent.ConcurrentHashMap$CollectionView;\
+			java.util.Collections$SynchronizedCollection;\
+			java.util.concurrent.CopyOnWriteArrayList;\
+			java.util.concurrent.CopyOnWriteArraySet;\
+			java.util.concurrent.BlockingQueue;\
+			java.util.concurrent.ConcurrentSkipListSet;\
+			java.util.concurrent.ConcurrentSkipListMap$EntrySet;\
+			java.util.concurrent.ConcurrentSkipListMap$KeySet;\
+			java.util.concurrent.ConcurrentSkipListMap$Values;
+		jvm.driver.init=\
+			false
+		managed-logger.repository=\
+			autodetect
+		managed-logger.repository.enabled=\
+			true
+		managed-logger.repository.logging.warn.disabled-for=\
+			org.burningwave.core.assembler.ComponentContainer$ClassLoader;\
+			org.burningwave.core.classes.MemoryClassLoader;\
+			org.burningwave.core.classes.PathScannerClassLoader;
+		modules.export-all-to-all=\
+			true
+		resource-releaser.enabled=\
+			true
+		synchronizer.all-threads-monitoring.enabled=\
+			false
+		synchronizer.all-threads-monitoring.interval=\
+			90000
+		thread-supplier.default-daemon-flag-value=\
+			true
+		thread-supplier.default-thread-priority=\
+			5
+		thread-supplier.max-detached-thread-count=\
+			${thread-supplier.max-poolable-thread-count}
+		thread-supplier.max-detached-thread-count.elapsed-time-threshold-from-last-increase-for-gradual-decreasing-to-initial-value=\
+			30000
+		thread-supplier.max-detached-thread-count.increasing-step=\
+			autodetect
+		thread-supplier.max-poolable-thread-count=\
+			autodetect
+		thread-supplier.poolable-thread-request-timeout=\
+			6000
+
+
+2026-02-19 19:56:27,897 [Java indexing] INFO  o.b.core.jvm.BufferHandler - (BufferHandler.java:127) - default buffer size: 1024 bytes
+2026-02-19 19:56:27,899 [Java indexing] INFO  o.b.core.jvm.BufferHandler - (BufferHandler.java:141) - default allocation mode: ByteBuffer::allocateDirect
+2026-02-19 19:56:27,907 [Java indexing] INFO  org.burningwave.core.Cache - (Cache.java:76) - Building cache
+2026-02-19 19:56:27,952 [Java indexing] INFO  o.b.c.a.StaticComponentContainer - (StaticComponentContainer.java:443) - org.burningwave.core.assembler.StaticComponentContainer initialized in 0.1622294 seconds
+2026-02-19 19:56:28,888 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Config-server/src/main/java
+2026-02-19 19:56:28,894 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Config-server/src/main/resources
+2026-02-19 19:56:28,895 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Config-server/src/main/resources
+2026-02-19 19:56:28,896 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Config-server/src/test/java
+2026-02-19 19:56:28,897 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Config-server/src/test/resources
+2026-02-19 19:56:29,314 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /biblioteca-Entity/src/main/java
+2026-02-19 19:56:29,315 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /biblioteca-Entity/src/main/resources
+2026-02-19 19:56:29,315 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /biblioteca-Entity/src/test/java
+2026-02-19 19:56:29,316 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /biblioteca-Entity/src/test/resources
+2026-02-19 19:56:29,409 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /trabajadores-service/src/main/java
+2026-02-19 19:56:29,410 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /trabajadores-service/src/main/resources
+2026-02-19 19:56:29,410 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /trabajadores-service/src/main/resources
+2026-02-19 19:56:29,410 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /trabajadores-service/src/test/java
+2026-02-19 19:56:29,411 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /trabajadores-service/src/test/resources
+2026-02-19 19:56:29,788 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /usuario-service/src/main/java
+2026-02-19 19:56:29,789 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /usuario-service/src/main/resources
+2026-02-19 19:56:29,789 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /usuario-service/src/main/resources
+2026-02-19 19:56:29,790 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /usuario-service/src/test/java
+2026-02-19 19:56:29,790 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /usuario-service/src/test/resources
+2026-02-19 19:56:30,205 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Libros/src/main/java
+2026-02-19 19:56:30,205 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Libros/src/main/resources
+2026-02-19 19:56:30,205 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Libros/src/main/resources
+2026-02-19 19:56:30,205 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Libros/src/test/java
+2026-02-19 19:56:30,207 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Libros/src/test/resources
+2026-02-19 19:56:30,554 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /prestamos-service/src/main/java
+2026-02-19 19:56:30,554 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /prestamos-service/src/main/resources
+2026-02-19 19:56:30,555 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /prestamos-service/src/main/resources
+2026-02-19 19:56:30,555 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /prestamos-service/src/test/java
+2026-02-19 19:56:30,555 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /prestamos-service/src/test/resources
+2026-02-19 19:56:30,870 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /api-gateway/src/main/java
+2026-02-19 19:56:30,870 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /api-gateway/src/main/resources
+2026-02-19 19:56:30,871 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /api-gateway/src/main/resources
+2026-02-19 19:56:30,871 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /api-gateway/src/test/java
+2026-02-19 19:56:30,871 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /api-gateway/src/test/resources
+2026-02-19 19:56:31,160 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /eureka-server/src/main/java
+2026-02-19 19:56:31,160 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /eureka-server/src/main/resources
+2026-02-19 19:56:31,161 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /eureka-server/src/main/resources
+2026-02-19 19:56:31,161 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /eureka-server/src/test/java
+2026-02-19 19:56:31,162 [Worker-1: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /eureka-server/src/test/resources
+2026-02-19 19:56:31,475 [Worker-1: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 8 project(s) in 11 sec
+2026-02-19 19:56:31,586 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2026-02-19 19:56:33,647 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:Config-server:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\Config-server\pom.xml.
+2026-02-19 19:56:34,096 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:Libros:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\Libros\pom.xml.
+2026-02-19 19:56:34,741 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:34,782 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier  to /usuario-service/target/classes
+2026-02-19 19:56:34,814 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:api-gateway:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\api-gateway\pom.xml.
+2026-02-19 19:56:34,982 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\biblioteca-Entity\pom.xml.
+2026-02-19 19:56:35,022 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:eureka-server:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\eureka-server\pom.xml.
+2026-02-19 19:56:35,230 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:prestamos-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\prestamos-service\pom.xml.
+2026-02-19 19:56:35,350 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:35,351 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/Libros: com.example:Libros:0.0.1-SNAPSHOT with classifier  to /Libros/target/classes
+2026-02-19 19:56:35,371 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier  to /usuario-service/target/classes
+2026-02-19 19:56:35,409 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:usuario-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\trabajadores-service\pom.xml.
+2026-02-19 19:56:35,502 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:35,543 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.cibertec:usuario-service:0.0.1-SNAPSHOT @ D:\Proycto\Biblioteca\usuario-service\pom.xml.
+2026-02-19 19:56:35,664 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier  to /biblioteca-Entity/target/classes
+2026-02-19 19:56:37,256 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Config-server/src/main/java
+2026-02-19 19:56:37,256 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Config-server/src/main/resources
+2026-02-19 19:56:37,256 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Config-server/src/main/resources
+2026-02-19 19:56:37,257 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Config-server/src/test/java
+2026-02-19 19:56:37,257 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Config-server/src/test/resources
+2026-02-19 19:56:37,438 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Libros/src/main/java
+2026-02-19 19:56:37,438 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Libros/src/main/resources
+2026-02-19 19:56:37,438 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Libros/src/main/resources
+2026-02-19 19:56:37,438 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Libros/src/test/java
+2026-02-19 19:56:37,439 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Libros/src/test/resources
+2026-02-19 19:56:37,698 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /api-gateway/src/main/java
+2026-02-19 19:56:37,698 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /api-gateway/src/main/resources
+2026-02-19 19:56:37,698 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /api-gateway/src/main/resources
+2026-02-19 19:56:37,698 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /api-gateway/src/test/java
+2026-02-19 19:56:37,699 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /api-gateway/src/test/resources
+2026-02-19 19:56:37,904 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /biblioteca-Entity/src/main/java
+2026-02-19 19:56:37,905 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /biblioteca-Entity/src/main/resources
+2026-02-19 19:56:37,905 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /biblioteca-Entity/src/test/java
+2026-02-19 19:56:37,905 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /biblioteca-Entity/src/test/resources
+2026-02-19 19:56:37,953 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /eureka-server/src/main/java
+2026-02-19 19:56:37,953 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /eureka-server/src/main/resources
+2026-02-19 19:56:37,953 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /eureka-server/src/main/resources
+2026-02-19 19:56:37,954 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /eureka-server/src/test/java
+2026-02-19 19:56:37,954 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /eureka-server/src/test/resources
+2026-02-19 19:56:38,210 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /prestamos-service/src/main/java
+2026-02-19 19:56:38,211 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /prestamos-service/src/main/resources
+2026-02-19 19:56:38,212 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /prestamos-service/src/main/resources
+2026-02-19 19:56:38,212 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /prestamos-service/src/test/java
+2026-02-19 19:56:38,213 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /prestamos-service/src/test/resources
+2026-02-19 19:56:38,516 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /trabajadores-service/src/main/java
+2026-02-19 19:56:38,516 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /trabajadores-service/src/main/resources
+2026-02-19 19:56:38,517 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /trabajadores-service/src/main/resources
+2026-02-19 19:56:38,517 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /trabajadores-service/src/test/java
+2026-02-19 19:56:38,517 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /trabajadores-service/src/test/resources
+2026-02-19 19:56:38,815 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /usuario-service/src/main/java
+2026-02-19 19:56:38,815 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /usuario-service/src/main/resources
+2026-02-19 19:56:38,815 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /usuario-service/src/main/resources
+2026-02-19 19:56:38,815 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /usuario-service/src/test/java
+2026-02-19 19:56:38,816 [Worker-24: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /usuario-service/src/test/resources
+2026-02-19 19:56:39,415 [Worker-24: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 8 poms: local refresh takes 0,00 sec, refresh facades takes 5,00 sec, update config takes 1,00 sec 
+2026-02-19 19:56:39,832 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:39,858 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:39,862 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\Config-server\src\test\resources
+2026-02-19 19:56:40,292 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:40,311 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:40,316 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\api-gateway\src\test\resources
+2026-02-19 19:56:40,469 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\biblioteca-Entity\src\main\resources
+2026-02-19 19:56:40,472 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\biblioteca-Entity\src\test\resources
+2026-02-19 19:56:40,876 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:40,900 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:56:40,903 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\eureka-server\src\test\resources
+2026-02-19 19:56:41,239 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:41,255 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:56:41,258 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\trabajadores-service\src\test\resources
+2026-02-19 19:56:41,717 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:41,740 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:56:41,743 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\usuario-service\src\test\resources
+2026-02-19 19:56:42,007 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:42,016 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:56:42,019 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-02-19 19:56:42,258 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-19 19:56:42,285 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:56:42,288 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\prestamos-service\src\test\resources
+2026-02-19 19:57:39,802 [Worker-12: Launching Libros - LibrosApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:57:39,803 [Worker-12: Launching Libros - LibrosApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier null to /usuario-service/target/classes
+2026-02-19 19:57:39,966 [Worker-12: Launching Libros - LibrosApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:57:39,967 [Worker-12: Launching Libros - LibrosApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier null to /usuario-service/target/classes
+2026-02-19 19:57:40,133 [Worker-12: Launching Libros - LibrosApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:57:40,133 [Worker-12: Launching Libros - LibrosApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier null to /usuario-service/target/classes
+2026-02-19 19:57:59,836 [Worker-7: Launching usuario-service - UsuarioServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:00,002 [Worker-7: Launching usuario-service - UsuarioServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:00,170 [Worker-7: Launching usuario-service - UsuarioServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:17,229 [Worker-0: Launching trabajadores-service - UsuarioServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:17,395 [Worker-0: Launching trabajadores-service - UsuarioServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:17,561 [Worker-0: Launching trabajadores-service - UsuarioServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:36,615 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:36,615 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/Libros: com.example:Libros:0.0.1-SNAPSHOT with classifier null to /Libros/target/classes
+2026-02-19 19:58:36,615 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier null to /usuario-service/target/classes
+2026-02-19 19:58:36,778 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:36,778 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/Libros: com.example:Libros:0.0.1-SNAPSHOT with classifier null to /Libros/target/classes
+2026-02-19 19:58:36,779 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier null to /usuario-service/target/classes
+2026-02-19 19:58:36,956 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/biblioteca-Entity: com.cibertec:biblioteca-Entity:0.0.1-SNAPSHOT with classifier null to /biblioteca-Entity/target/classes
+2026-02-19 19:58:36,957 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/Libros: com.example:Libros:0.0.1-SNAPSHOT with classifier null to /Libros/target/classes
+2026-02-19 19:58:36,957 [Worker-22: Launching prestamos-service - PrestamosServiceApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/usuario-service: com.cibertec:usuario-service:0.0.1-SNAPSHOT with classifier null to /usuario-service/target/classes
+2026-02-19 19:58:39,801 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:58:39,802 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 19:58:39,804 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\trabajadores-service\src\test\resources
+2026-02-19 20:08:11,012 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 20:08:11,012 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-19 20:08:11,014 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Proycto\Biblioteca\usuario-service\src\test\resources
